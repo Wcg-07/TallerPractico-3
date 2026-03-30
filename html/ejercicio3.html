@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+     <meta name="author" content="Wilson Castro Garcia">
+    <title>EjercicioCSS#3</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+ 
+        body {
+            font-family: Georgia, serif;
+            padding: 16px;
+        }
+ 
+       
+        .barraNavegacion {
+            display: flex;
+            gap: 6px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #ccc;
+            margin-bottom: 16px;
+        }
+ 
+        .barraNavegacion a {
+            color: #2a2aaa;
+            text-decoration: none;
+            font-size: 14px;
+        }
+ 
+        .barraNavegacion span { color: #999; font-size: 14px; }
+ 
+        
+        .contenedorPrincipal {
+            display: grid;
+            grid-template-columns: 2fr 2fr 1fr;
+            gap: 16px;
+            align-items: start;
+             border: 1px solid #bbb;
+        }
+ 
+        
+        .columnaIzquierda {
+            border: 1px solid #bbb;
+            padding: 10px;
+        }
+ 
+        .columnaIzquierda p {
+            font-size: 12px;
+            line-height: 1.7;
+            color: #333;
+            margin-top: 10px;
+        }
+ 
+       
+        .columnaCentral {
+           
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+ 
+        .filaMiniaturtas {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+ 
+        .tarjetaCentral {
+           
+            padding: 10px;
+        }
+ 
+        .tarjetaCentral p {
+            font-size: 12px;
+            line-height: 1.6;
+            color: #333;
+            margin-top: 10px;
+        }
+ 
+      
+        .columnaDerecha {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        
+        }
+ 
+        
+        img {
+            width: 100%;
+            object-fit: cover;
+            display: block;
+        }
+ 
+        .imagenGrande    { height: 220px; }
+        .imagenMediana   { height: 180px; }
+        .imagenLateral   { height: 80px; width: 150px; }
+    </style>
+</head>
+<body>
+ 
+    <nav class="barraNavegacion">
+        <a href="#">Opción 1</a><span>|</span>
+        <a href="#">Opción 2</a><span>|</span>
+        <a href="#">Opción 3</a><span>|</span>
+        <a href="#">Opción 4</a><span>|</span>
+        <a href="#">Opción 5</a><span>|</span>
+        <a href="#">Opción 6</a>
+    </nav>
+ 
+    <div class="contenedorPrincipal">
+ 
+       
+        <div class="columnaIzquierda">
+            <p>Group Name</p>
+            <img class="imagenGrande" src="../recursos/Imagenes/inteligencia-artificial.jpg">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet obcaecati animi, ullam nulla distinctio expedita voluptatum inventore dolorum modi veniam, sed repellat esse pariatur necessitatibus ipsam perferendis, temporibus consectetur deserunt.</p>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repudiandae est nihil, culpa pariatur rem voluptates inventore debitis saepe quis ut eaque, illo beatae asperiores nesciunt quaerat quia dolorem animi corrupti.</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nisi aspernatur, quas, laborum officiis consectetur aliquam tempora, iste quaerat animi ab illo placeat vero sint. At ex excepturi tempore placeat blanditiis.</p>
+            
+ </div>
+        
+            <div class="tarjetaCentral">
+                <br> <br><br><br>
+                <img class="imagenMediana" src="../recursos/Imagenes/Imagen-SIMPOSIUM.webp">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus accusamus neque dolores quaerat fuga amet voluptatum itaque, pariatur laborum, et iure eum modi sint eaque expedita? Tempore facilis officia neque!</p>
+            </div>
+            
+
+
+       
+        <div class="columnaDerecha">
+            <br>
+            <img class="imagenLateral" src="../recursos/Imagenes/pag_26a.png">
+            <img class="imagenLateral" src="../recursos/Imagenes/post_thumbnail-4efabca9bd56b38edc0058c4ba006481-1000x667.webp">
+            <img class="imagenLateral" src="../recursos/Imagenes/tecnologia-.webp">
+            <img class="imagenLateral" src="../recursos/Imagenes/B-MK_02_2121x.progressive.webp">
+            <img class="imagenLateral" src="../recursos/Imagenes/5-TECNOLOGIAS.png">
+        </div>
+    </div>
+</body>
+
+<a href="../index.html">volver al inicio</a>
+</html>

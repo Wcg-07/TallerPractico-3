@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+     <meta name="author" content="Wilson Castro Garcia">
+    <title>EjemploCSS#1</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000000;
+        }
+
+
+        .encabezadoPrincipal {
+            background-color: #c8a000;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 5px solid #c8c8c8;
+           
+        }
+
+        .encabezadoPrincipal h1 {
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+
+        .barraNavegacion {
+            background-color: #c8c8c8;
+            border-top: 5px solid #c8c8c8;
+            border-bottom: 5px solid #c8c8c8;
+        }
+
+        .listaNavegacion {
+            display: flex;
+            list-style: none;
+            justify-content: flex-start;
+        }
+
+        .elementoNavegacion a {
+            display: block;
+            padding: 10px 30px;
+            color: #c8a000;
+            text-decoration: none;
+            font-size: 14px;
+            border-right: 1px solid #c8c8c8;
+            
+        }
+
+
+
+        .elementoNavegacion a:hover {
+            background-color: #c8c8c8;
+        }
+
+        .contenedorPrincipal {
+            display: flex;
+            padding: 12px;
+            background-color: #727171;
+        }
+
+
+        .tarjeta {
+            background-color: #e8e8e8;
+            border: 1px solid #b0b0b0;
+            display: flex;
+            flex-direction: column;
+            padding: 100px;
+            margin: 6px;
+        }
+
+        .tarjeta img {
+            width: 100%;
+            height: 50%;
+            object-fit: cover;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .tarjeta p {
+            font-size: 13px;
+            color: #222;
+            flex: 1;
+            margin-bottom: 10px;
+        }
+
+        .botonTarjeta {
+            background-color: #d0d0d0;
+            border: 1px solid #999;
+            padding: 5px 12px;
+            font-size: 13px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+
+        .tarjetaPequena {
+            flex: 1;
+            min-width: 25%;
+            max-width: 25%;
+        }
+
+        .tarjetaGrande {
+            flex: 2;
+            min-width: 50%;
+            max-width: 50%;
+
+        }
+
+        .tarjetaGrande img {
+            height: 70%;
+        }
+
+
+        .pieDePagina {
+            background-color: #c8a000;
+            text-align: center;
+            padding: 8px;
+            color: white;
+            font-size: 13px;
+            border-top: 2px solid #a07800;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="encabezadoPrincipal">
+        <h1>Power Grid Homepage</h1>
+    </header>
+
+    <nav class="barraNavegacion">
+        <ul class="listaNavegacion">
+            <li class="elementoNavegacion"><a href="#">Home</a></li>
+            <li class="elementoNavegacion"><a href="#">About</a></li>
+            <li class="elementoNavegacion"><a href="#">Blog</a></li>
+            <li class="elementoNavegacion"><a href="#">Careers</a></li>
+            <li class="elementoNavegacion"><a href="#">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenedorPrincipal">
+
+
+        <div class="tarjeta tarjetaPequena">
+           <img src="../recursos/Imagenes/Paisaje.jpg" alt="Paisaje">
+            <p>This is some awesome content that is on the page.</p>
+            <button class="botonTarjeta">Go Somewhere</button>
+        </div>
+
+
+        <div class="tarjeta tarjetaPequena">
+            <img src="../recursos/Imagenes/img-venado-cola-blanca.webp" alt="Venado">
+            <p>This is more content than the previous box, but less than the next.</p>
+
+            <button class="botonTarjeta">Click Me</button>
+        </div>
+
+
+        <div class="tarjeta tarjetaGrande">
+            <img src="../recursos/Imagenes/cabra_5785_1200.jpg" alt="Cabra">
+            <p>We have lots of content here to show that content can grow, and everything can be the same size if you
+                use flexbox. Even if this has tons of text, it will line up with the other sections.</p>
+            <button class="botonTarjeta">Do Something</button>
+        </div>
+
+    </main>
+
+    <footer class="pieDePagina">
+        <p>Copyright &copy; 2016</p>
+    </footer>
+
+
+    <a href="../index.html">Vover al inicio</a>
+
+</body>
+
+</html>
